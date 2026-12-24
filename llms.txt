@@ -1,0 +1,32 @@
+# Sky Valley
+
+> Sky Valley (SKYVALLEYPRO (SMC-PRIVATE) LIMITED) is a software company that designs, builds and runs ERP, CRM, SaaS, cloud and AI systems for companies around the world. Founder and CEO: Nasir Khalil.
+
+## Services
+- ERP and CRM systems
+- AI and automation
+- SaaS platforms with subscriptions, roles, billing and an admin panel
+- Mobile apps for Android and iOS, including Google Play and App Store launch
+- Web portals and dashboards
+- Cloud and DevOps on Azure, AWS or the client's own servers
+- Real time video and chat
+- Integrations and data
+- System modernisation
+- UX and product design
+- Security
+
+## Products
+- [Nearry](https://nearry.app): a social app for finding people, communities and events nearby. Coming soon on Android and iOS.
+- SkyMeet: video meetings, calls and team chat a company can host on its own servers. In development.
+- MediLink: a white label telemedicine platform for clinics, with online booking and video visits. Demo on request.
+
+## How a project runs
+Plan, design, build, support. Scope, price and dates are agreed before work starts. On client projects the source code, data and accounts belong to the client.
+
+## Pages
+- [Home](https://skyvalleypro.com/)
+- [Privacy Policy](https://skyvalleypro.com/privacy.html)
+- [Terms of Use](https://skyvalleypro.com/terms.html)
+
+## Contact
+support@skyvalleypro.com
