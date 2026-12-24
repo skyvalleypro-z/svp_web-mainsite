@@ -25,8 +25,8 @@ Plan, design, build, support. Scope, price and dates are agreed before work star
 
 ## Pages
 - [Home](https://skyvalleypro.com/)
-- [Privacy Policy](https://skyvalleypro.com/privacy.html)
-- [Terms of Use](https://skyvalleypro.com/terms.html)
+- [Privacy Policy](https://skyvalleypro.com/privacy)
+- [Terms of Use](https://skyvalleypro.com/terms)
 
 ## Contact
 support@skyvalleypro.com
