@@ -1,7 +1,7 @@
-// Visitor statistics. Nothing here loads until the visitor accepts.
+// Visitor statistics. Nothing here loads until the visitor accepts all cookies.
 (() => {
   const GA = 'G-GLQRL8BRNV';
-  const CLARITY = ''; // Microsoft Clarity project ID, heatmaps start once this is filled in
+  const CLARITY = 'zy41ntvlle';
   const KEY = 'sv-stats', YEAR = 365 * 864e5;
 
   const read = () => {
@@ -56,7 +56,7 @@
     bar = document.createElement('section');
     bar.className = 'consent';
     bar.setAttribute('aria-label', 'Cookies');
-    bar.innerHTML = '<p>May we use cookies to see which pages are useful? No ads. <a href="/privacy.html#cookies">Read more</a></p><div><button class="btn ghost" type="button" value="no">No thanks</button><button class="btn" type="button" value="yes">Accept</button></div>';
+    bar.innerHTML = '<p>Essential cookies keep this website working. All cookies also help us see which pages are useful. No ads. <a href="/privacy#cookies">Read more</a></p><div><button class="btn ghost" type="button" value="no">Essential only</button><button class="btn" type="button" value="yes">Accept all</button></div>';
     bar.addEventListener('click', e => {
       const b = e.target.closest('button');
       if (!b) return;
